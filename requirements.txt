@@ -1,0 +1,17 @@
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python-headless
+facenet-pytorch
+numpy
+pillow
+albumentations
+onnx
+onnxruntime
+fastapi
+uvicorn[standard]
+streamlit
+tqdm
+scikit-learn
+tensorboard
+wandb
+python-multipart
